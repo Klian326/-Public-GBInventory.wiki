@@ -21,3 +21,6 @@ BGInventory is a very accessible and fast Grid-Based inventory system for Unreal
 * **Equipment Example**: simple blueprint example of a working Equipment UI, using **UGBI_Widget_Slot**.
 * **Debug Logging**: you can enable debug logging to see what's going on in your classes while testing.
 
+# Support:
+Discord Server - https://discord.gg/DQRFRJMvQJ
+Discord ID: Klian
