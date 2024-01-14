@@ -26,4 +26,4 @@ Parent: [UUserWidget](https://docs.unrealengine.com/5.1/en-US/API/Runtime/UMG/Bl
 
 ![UImage](https://github.com/Klian326/UnrealDocResources/assets/48155922/4c3e89f4-2e69-4ed9-8658-4a1c140ebcb1) UImage* ItemImage [BindWidget] => _Icon image_
 
-![UTextBlock](https://github.com/Klian326/UnrealDocResources/assets/48155922/27f977c2-b7f1-4d01-9f53-e440e080e258) UTextBlock* ItemCount => _Stack count visualization_
+![UTextBlock](https://github.com/Klian326/UnrealDocResources/assets/48155922/27f977c2-b7f1-4d01-9f53-e440e080e258) UTextBlock* ItemCount [BindWidget] => _Stack count visualization_
