@@ -15,3 +15,15 @@ Parent: [UUserWidget](https://docs.unrealengine.com/5.1/en-US/API/Runtime/UMG/Bl
 ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates OriginCoords => _Origin coordinates of this item (top left corner) in the inventory_
 
 ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) Amount => _Amount of items in this stack_
+
+![UuserWidgetIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/368d8b75-00c3-4e09-a765-cea9751ffa9b) UGBI_Widget_Grid* GridParentWidget => _Pointer to the Grid this widget belongs to_
+
+# Components
+
+![UBoxSize](https://github.com/Klian326/UnrealDocResources/assets/48155922/2c5f4308-de3e-40fd-8edd-2302659ce24c) USizeBox* ItemSizeBox [BindWidget] => _Main component used to resize this widget and match the specified item size_
+
+![UBorder](https://github.com/Klian326/UnrealDocResources/assets/48155922/092334b8-85a4-4c4f-9e31-16dbf441af19) UBorder* ItemBorder [BindWidget] => _Background border of this widget_
+
+![UImage](https://github.com/Klian326/UnrealDocResources/assets/48155922/4c3e89f4-2e69-4ed9-8658-4a1c140ebcb1) UImage* ItemImage [BindWidget] => _Icon image_
+
+![UTextBlock](https://github.com/Klian326/UnrealDocResources/assets/48155922/27f977c2-b7f1-4d01-9f53-e440e080e258) UTextBlock* ItemCount => _Stack count visualization_
