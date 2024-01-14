@@ -38,3 +38,11 @@ Widget used as inventory representation.
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ virtual void RemoveFromInventory(const FGBInventoryCoordinates Origin, const int32 Amount = 1) => _Remove an item from the associated inventory. (Component)_
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ DropFromInventory(const FGBInventoryCoordinates Origin) => _Drop an item from the associated inventory. (Component)_
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ SetGrid(const FGBInventoryCoordinates& InGridSize, const float& InSquareSize) => _Set the grid visual representation. (Size, colors, brush etc...)_
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateItems() => _Set the grid visual representation. (Size, colors, brush etc...)._
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateItems() => _Update the visual representation to match the current state of the inventory._
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) ItemEntriesAreDifferent(const FGBInventoryEntry Entry1, UGBI_Widget_Item* WidgetEntry)
