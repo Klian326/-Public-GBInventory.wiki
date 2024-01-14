@@ -28,6 +28,8 @@ _Enables Log Debug._
 _List of widget contained in this grid widget (runtime)._
 
 ***
+***
+***
 
 # Components
 ![UuserWidgetIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/368d8b75-00c3-4e09-a765-cea9751ffa9b) UGBI_Widget_GridDrawer* GridDrawer [BindWidget]
@@ -46,6 +48,8 @@ _Widget border._
 
 _Canvas containing item widgets._
 
+***
+***
 ***
 
 # Functions
