@@ -26,7 +26,7 @@ Base class for UI objects designed to receive items. (UGBI_Widget_Grid, UGBI_Wid
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) [FGameplayTagContainer](https://docs.unrealengine.com/5.1/en-US/API/Runtime/GameplayTags/FGameplayTagContainer/) GetDisallowedTags() => Return the disallowed tags preventing the acceptance of an item.
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateByInventoryComponent() => Link this widget to a specific inventory component, acting as a visual representation of it.
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateByInventoryComponent(class UGBInventoryComponent* InInventory) => Link this widget to a specific inventory component, acting as a visual representation of it.
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ RemoveUpdateByInventoryComponent() => Remove the link between this widget and the currently assigned inventory.
 
