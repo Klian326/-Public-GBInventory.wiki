@@ -11,6 +11,8 @@ Widget used as inventory representation.
 
 ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool bDebug => Enables Log Debug.
 
+![Icon_Map_Struct-Pointer](https://github.com/Klian326/UnrealDocResources/assets/48155922/2af81fdf-e42e-4094-a787-9a2710182e60) TMap<struct FGBInventoryCoordinates, class UGBI_Widget_Item*> ItemWidgets => List of widget contained in this grid widget (runtime)
+
 ## Components
 ![UuserWidgetIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/368d8b75-00c3-4e09-a765-cea9751ffa9b) UGBI_Widget_GridDrawer* GridDrawer [BindWidget] => Custom widget which will draw the lines for the inventory grid.
 
