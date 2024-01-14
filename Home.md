@@ -23,4 +23,5 @@ BGInventory is a very accessible and fast Grid-Based inventory system for Unreal
 
 # Support:
 Discord Server - https://discord.gg/DQRFRJMvQJ
+
 Discord ID: Klian
