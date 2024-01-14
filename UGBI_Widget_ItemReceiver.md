@@ -15,8 +15,6 @@ Base class for UI objects designed to receive items. (UGBI_Widget_Grid, UGBI_Wid
 ## Delegates
 ![DelegateIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/65fa1c55-284c-4fe8-b622-eb1fe1aec229) FOnReceiveEntry OnReceiveEntry = Called when this widget receives an item through a drag and drop event.
 
- ![DelegateIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/65fa1c55-284c-4fe8-b622-eb1fe1aec229) FOnRejectEntry OnRejectEntry = Called when this widget receives but rejects an item through a drag and drop event.
+![DelegateIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/65fa1c55-284c-4fe8-b622-eb1fe1aec229) FOnRejectEntry OnRejectEntry = Called when this widget receives but rejects an item through a drag and drop event.
 
-
-
-
+## Functions
