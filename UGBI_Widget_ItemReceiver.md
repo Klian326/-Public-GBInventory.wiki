@@ -17,6 +17,8 @@ Base class for UI objects designed to receive items. (UGBI_Widget_Grid, UGBI_Wid
 
 ![DelegateIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/65fa1c55-284c-4fe8-b622-eb1fe1aec229) FOnRejectEntry OnRejectEntry => Called when this widget receives but rejects an item through a drag and drop event.
 
+![DelegateIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/65fa1c55-284c-4fe8-b622-eb1fe1aec229) FOnItemRemoved OnItemRemoved => Called when an item is removed from this slot.
+
 ## Functions
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) UGBInventoryComponent* GetLinkedInventory() => Return the inventory associated with this widget.
 
