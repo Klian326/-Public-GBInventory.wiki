@@ -18,7 +18,7 @@ Widget used as inventory representation.
 ***
 
 # Components
-![UuserWidgetIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/368d8b75-00c3-4e09-a765-cea9751ffa9b) UGBI_Widget_GridDrawer* GridDrawer [BindWidget] => _Custom widget which will draw the lines for the inventory grid._
+![UuserWidgetIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/368d8b75-00c3-4e09-a765-cea9751ffa9b) ![UGBI_Widget_GridDrawer*](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_GridDrawer) GridDrawer [BindWidget] => _Custom widget which will draw the lines for the inventory grid._
 
 ![UBorder](https://github.com/Klian326/UnrealDocResources/assets/48155922/092334b8-85a4-4c4f-9e31-16dbf441af19) [UBorder](https://docs.unrealengine.com/5.1/en-US/API/Runtime/UMG/Components/UBorder/)* GridBorder [BindWidget] => _Widget border._
 
