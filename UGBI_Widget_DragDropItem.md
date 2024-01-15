@@ -10,19 +10,13 @@ Widget used for the drag-drop operation.
 
 _Log Debug?_
 
-***
-
 ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBI_Widget_Item* WidgetPointer 
 
 _Pointer to the root widget item still in the grid inventory after the drag event_
 
-***
-
 ![Icon_Vector](https://github.com/Klian326/UnrealDocResources/assets/48155922/33654158-b193-46c8-bccb-c6c97b127bbc) FVector2D DragOffset
 
 _Offset of the mouse cursor from the point 0 of the dragged widget_
-
-***
 
 ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool bOnValidGrid
 
@@ -34,31 +28,21 @@ _Used to signal if the DragDrop Widget is over a valid receiver [UGBI_Widget_Ite
 
 _Return the associated inventory._
 
-***
-
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ SetItemWidget(UGBI_Widget_Item* ItemWidget)
 
 _Set original Item widget reference (UGBI_Widget_Item)._
-
-***
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBI_Widget_Item* GetItemWidget()
 
 _Return the original Item widget reference (UGBI_Widget_Item)._
 
-***
-
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) FGBInventoryItem GetItemData() 
 
 _Return the data of the currently represented item._
 
-***
-
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) int32 GetItemAmount()
 
 _Return the stack value of the current represented item._
-
-***
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates GetItemSize()
 
