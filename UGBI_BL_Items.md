@@ -46,19 +46,19 @@ _Return true if the item (widget) is overlapping any other item in the specified
 
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Int](https://github.com/Klian326/UnrealDocResources/assets/48155922/26cac3aa-897c-4525-ab07-dbf1ae0dad06) TArray<int32> GetOverlappingItems(UObject* WorldContextObject, const FGBInventoryData& InventoryDataRef, const FGBInventoryCoordinates Origin, const FGBInventoryItem InItem)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Int](https://github.com/Klian326/UnrealDocResources/assets/48155922/26cac3aa-897c-4525-ab07-dbf1ae0dad06) TArray< int32 > GetOverlappingItems(UObject* WorldContextObject, const FGBInventoryData& InventoryDataRef, const FGBInventoryCoordinates Origin, const FGBInventoryItem InItem)
 
 _Return the all the slots overlapping a given origin + item size (including the invalid/empy ones)._
 
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Int](https://github.com/Klian326/UnrealDocResources/assets/48155922/26cac3aa-897c-4525-ab07-dbf1ae0dad06) TArray<int32> FilterOriginIndexes(UObject* WorldContextObject, const FGBInventoryData& InventoryDataRef, TArray<int32> OverlappingIndexes, const FGBInventoryCoordinates InInventorySize)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Int](https://github.com/Klian326/UnrealDocResources/assets/48155922/26cac3aa-897c-4525-ab07-dbf1ae0dad06) TArray< int32 > FilterOriginIndexes(UObject* WorldContextObject, const FGBInventoryData& InventoryDataRef, TArray< int32 > OverlappingIndexes, const FGBInventoryCoordinates InInventorySize)
 
 _Return only indexes associated with a valid entry (origin index) (Similar to GetValidItemIndexes, different method)._
 
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Int](https://github.com/Klian326/UnrealDocResources/assets/48155922/26cac3aa-897c-4525-ab07-dbf1ae0dad06) TArray<int32> GetValidItemIndexes(UObject* WorldContextObject, const TArray<FGBInventoryEntry> InEntries)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Int](https://github.com/Klian326/UnrealDocResources/assets/48155922/26cac3aa-897c-4525-ab07-dbf1ae0dad06) TArray< int32 > GetValidItemIndexes(UObject* WorldContextObject, const TArray< FGBInventoryEntry > InEntries)
 
 _Filter slots by item index, removes all empty / not origin slots (Similar to FilterOriginIndexes, different method)._
 
@@ -76,7 +76,7 @@ _Return the first available index for a given item. -1 if none._
 
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Int](https://github.com/Klian326/UnrealDocResources/assets/48155922/26cac3aa-897c-4525-ab07-dbf1ae0dad06) TArray<int32> FindAllAvailableIndexes(UObject* WorldContextObject, const FGBInventoryData Inventory, FGBInventoryItem& StructObj, const FGBInventoryCoordinates InventorySize)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Int](https://github.com/Klian326/UnrealDocResources/assets/48155922/26cac3aa-897c-4525-ab07-dbf1ae0dad06) TArray< int32 > FindAllAvailableIndexes(UObject* WorldContextObject, const FGBInventoryData Inventory, FGBInventoryItem& StructObj, const FGBInventoryCoordinates InventorySize)
 
 _Return all the available indexes for a given item._
 
@@ -88,7 +88,7 @@ _Return the first available coordinates for a given item. -1 -1 if none._
 
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Struct](https://github.com/Klian326/UnrealDocResources/assets/48155922/e4580ed5-4507-4262-bc9a-7b46f49c633a) TArray<FGBInventoryCoordinates> FindAllAvailableCoordinates(UObject* WorldContextObject, const FGBInventoryData Inventory, FGBInventoryItem& StructObj, const FGBInventoryCoordinates InventorySize)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Struct](https://github.com/Klian326/UnrealDocResources/assets/48155922/e4580ed5-4507-4262-bc9a-7b46f49c633a) TArray< FGBInventoryCoordinates > FindAllAvailableCoordinates(UObject* WorldContextObject, const FGBInventoryData Inventory, FGBInventoryItem& StructObj, const FGBInventoryCoordinates InventorySize)
 
 _Return all the available coordinates for a given item._
 
@@ -131,19 +131,19 @@ _Return true if a given item doesn't exceed a given inventory size._
 ***
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Struct](https://github.com/Klian326/UnrealDocResources/assets/48155922/e4580ed5-4507-4262-bc9a-7b46f49c633a) TArray<FGBInventoryEntry> OrderItemsBySize(UObject* WorldContextObject, const TArray<FGBInventoryEntry> InEntries)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Struct](https://github.com/Klian326/UnrealDocResources/assets/48155922/e4580ed5-4507-4262-bc9a-7b46f49c633a) TArray< FGBInventoryEntry > OrderItemsBySize(UObject* WorldContextObject, const TArray< FGBInventoryEntry > InEntries)
 
 _Order a list of Entries by Size and Stack Count, skips Null items._
 
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Struct](https://github.com/Klian326/UnrealDocResources/assets/48155922/e4580ed5-4507-4262-bc9a-7b46f49c633a) TArray<FGBInventoryEntry> ReorderInventory(UObject* WorldContextObject, const TArray<FGBInventoryEntry> InEntries, const FGBInventoryCoordinates InventorySize, TArray<FGBInventoryEntry>& OutEntriesToDrop)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Struct](https://github.com/Klian326/UnrealDocResources/assets/48155922/e4580ed5-4507-4262-bc9a-7b46f49c633a) TArray< FGBInventoryEntry > ReorderInventory(UObject* WorldContextObject, const TArray< FGBInventoryEntry > InEntries, const FGBInventoryCoordinates InventorySize, TArray< FGBInventoryEntry >& OutEntriesToDrop)
 
 _Reorder an inventory, returns the new inventory structure and a list of items which will be dropped because they can't fit the inventory after the new disposition (rarely occuring)._
 
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) float GetOccupiedPercent(UObject* WorldContextObject, const TArray<FGBInventoryEntry> InEntries, const FGBInventoryCoordinates InventorySize)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Float](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/594a34a8-a22c-41ee-b735-008ad1d199f9) float GetOccupiedPercent(UObject* WorldContextObject, const TArray< FGBInventoryEntry > InEntries, const FGBInventoryCoordinates InventorySize)
 
 _Return the percentage (0 to 1) of occupied grid cells in the inventory. Doesn't consider stack sizes._
 
@@ -191,7 +191,7 @@ _Spawn a given item, assign the specified stack value to it._
 
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_FName](https://github.com/Klian326/UnrealDocResources/assets/48155922/760c328b-2b1f-4c89-9697-257f15d98487) TArray<FName> CanFitAnySlot(UObject* WorldContextObject, const FGBInventorySlotList InSlots, const FGBInventoryItem InItem)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_FName](https://github.com/Klian326/UnrealDocResources/assets/48155922/760c328b-2b1f-4c89-9697-257f15d98487) TArray< FName > CanFitAnySlot(UObject* WorldContextObject, const FGBInventorySlotList InSlots, const FGBInventoryItem InItem)
 
 _Return a list of slot names the specified item can occupy, given a list of slots_
 
@@ -209,6 +209,6 @@ _Converts an inventory slot containing a live Actor pointer into a simple FGBInv
 
 ***
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Struct](https://github.com/Klian326/UnrealDocResources/assets/48155922/e4580ed5-4507-4262-bc9a-7b46f49c633a) TArray<FGBInventoryStoredSlot> ToStoredSlots(UObject* WorldContextObject, const TArray<FGBInventorySlot> InSlots, const bool bOnlyValid)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Struct](https://github.com/Klian326/UnrealDocResources/assets/48155922/e4580ed5-4507-4262-bc9a-7b46f49c633a) TArray< FGBInventoryStoredSlot > ToStoredSlots(UObject* WorldContextObject, const TArray< FGBInventorySlot > InSlots, const bool bOnlyValid)
 
 _Converts multiple inventory slots containing live Actor pointers into simple FGBInventoryStoredSlots. (ie SaveGame purposes)_
