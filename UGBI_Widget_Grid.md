@@ -27,7 +27,7 @@ Widget used as inventory representation.
 ***
 
 # Functions
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) FGBInventoryCoordinates GetDragAndDropMouseCoordinates(const FGeometry& InGeometry, const FPointerEvent& InDragDropEvent, UDragDropOperation* InOperation) => _Return the equivalent coordinates of the current cursor location when performing a drag and drop operation on this widget._
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates GetDragAndDropMouseCoordinates(const FGeometry& InGeometry, const FPointerEvent& InDragDropEvent, UDragDropOperation* InOperation) => _Return the equivalent coordinates of the current cursor location when performing a drag and drop operation on this widget._
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ AddItem(const FGBInventoryItem Item, const FGBInventoryCoordinates Origin, const int32 Amount = 1) => _Add a visual representation of an item to the grid. (UI)_
 
