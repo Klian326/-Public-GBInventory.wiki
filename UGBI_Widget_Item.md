@@ -38,3 +38,30 @@ Parent: [UUserWidget](https://docs.unrealengine.com/5.1/en-US/API/Runtime/UMG/Bl
 
 ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBInventoryComponent* GetLinkedInventory() => _Return the associated Inventory._
 
+v͟o͟i͟d͟ QuickAddToInventory(const FName InventoryName) => _Quickly add an item to the inventory (if possible)._
+
+v͟o͟i͟d͟ SplitItem() => _Split item stack in half_
+
+v͟o͟i͟d͟ AddToInventory(UGBI_Widget_Grid* NewInventory, const FGBInventoryCoordinates Origin) => _Add to associated inventory component._
+
+v͟o͟i͟d͟ RemoveFromInventory(const int32 InAmount) => _Remove from the associated inventory component._
+
+v͟o͟i͟d͟ DropFromInventory() => _Drop from the associated inventory component._
+
+![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryItem GetItemData() => _Return the data of the current item._
+
+v͟o͟i͟d͟ SetItemData(const FGBInventoryItem Item, const FGBInventoryCoordinates Origin, const int32 InAmount, const float InGridCellSize) => _Set data associated to this widget item_
+
+v͟o͟i͟d͟ SetItemDataByEntry(const FGBInventoryEntry Entry) => _Set data associated with this widget item using a FGBInventoryEntry parameter._
+
+![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates GetOriginCoords() => _Return the origin coordinates of this item in its original inventory._
+
+v͟o͟i͟d͟ RefreshItem() => _Refresh Item representation to reflect its associated stack/item._
+
+v͟o͟i͟d͟ SetIcon(UTexture2D* InIcon) => _Set icon of this widget._
+
+v͟o͟i͟d͟ SetSize(const FGBInventoryCoordinates InSize, const float UnitSize) => _Set size of this widget (for grids)._
+
+v͟o͟i͟d͟ SetItemCount(const int32 InCount) => _Set item count of this widget._
+
+v͟o͟i͟d͟ RotateWidget() => _Rotates the item widget._
