@@ -1,0 +1,3 @@
+Parent: [UActorComponent](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Components/UActorComponent/)
+
+***
