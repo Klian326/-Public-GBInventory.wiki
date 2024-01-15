@@ -28,7 +28,7 @@ _Offset of the mouse cursor from the point 0 of the dragged widget_
 
 _Used to signal if the DragDrop Widget is over a valid receiver [UGBI_Widget_ItemReceiver](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_Item)_
 
-# Function
+# Functions
 
 ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBInventoryComponent* GetLinkedInventory()
 
