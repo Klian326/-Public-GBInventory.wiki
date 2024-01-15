@@ -2,7 +2,7 @@ Parent: [UUserWidget](https://docs.unrealengine.com/5.1/en-US/API/Runtime/UMG/Bl
 
 ***
 
-Base class for UI objects designed to receive items. ([UGBI_Widget_Grid](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_Grid), UGBI_Widget_Slot and UGBI_Widget_Drop)
+Base class for UI objects designed to receive items. ([UGBI_Widget_Grid](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_Grid), [UGBI_Widget_Slot](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_Slot) and [UGBI_Widget_Drop](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_Drop))
 
 # Properties
 
