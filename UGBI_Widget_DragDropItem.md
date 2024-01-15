@@ -14,6 +14,8 @@ Widget used for the drag-drop operation.
 
 ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool bOnValidGrid => _Used to signal if the DragDrop Widget is over a valid receiver [UGBI_Widget_ItemReceiver](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_Item)_
 
+# Function
+
 ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBInventoryComponent* GetLinkedInventory() => _Return the associated inventory._
 
 v͟o͟i͟d͟ SetItemWidget(UGBI_Widget_Item* ItemWidget) => _Set original Item widget reference (UGBI_Widget_Item)._
@@ -23,7 +25,5 @@ v͟o͟i͟d͟ SetItemWidget(UGBI_Widget_Item* ItemWidget) => _Set original Item w
 ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) FGBInventoryItem GetItemData() => _Return the data of the currently represented item._
 
 ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) int32 GetItemAmount() => _Return the stack value of the current represented item._
-
-# Function
 
 ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates GetItemSize() => _Return the size of the represented item (in grid squares)._
