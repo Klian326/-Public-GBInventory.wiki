@@ -75,3 +75,21 @@ _Called when any item slot has changed_
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ SetInventorySlots(const TArray<FGBInventoryStoredSlot> NewSlots, const EGBI_SlotReplacementMethod ShouldDrop)
 
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateStoredInventorySlots()
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ TryAddToInventory(UGBInventoryItemObject* Object, const int32 Amount = 1)
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ TryAddToInventory_Struct(struct FGBInventoryItem StructObject, const int32 Amount = 1)
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ RemoveFromInventory(const FGBInventoryItem Item, const int32 Amount)
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ RemoveFromInventoryByIndex(const int32 Index, const int32 Amount = -1)
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ RemoveFromInventoryByCoordinates(const FGBInventoryCoordinates InCoords, const int32 Amount = -1)
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ DropFromInventoryByIndex(const int32 Index)
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ DropFromInventoryByCoordinates(const FGBInventoryCoordinates InCoords)
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ ReorderInventory()
+
