@@ -2,6 +2,8 @@ Parent: [UUserWidget](https://docs.unrealengine.com/5.1/en-US/API/Runtime/UMG/Bl
 
 ***
 
+Base class for UI objects designed to receive items. (UGBI_Widget_Grid, UGBI_Widget_Slot and UGBI_Widget_Drop)
+
 # Properties
 
 ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool bDebug
