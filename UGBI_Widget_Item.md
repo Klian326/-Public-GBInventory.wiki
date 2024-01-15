@@ -27,3 +27,14 @@ Parent: [UUserWidget](https://docs.unrealengine.com/5.1/en-US/API/Runtime/UMG/Bl
 ![UImage](https://github.com/Klian326/UnrealDocResources/assets/48155922/4c3e89f4-2e69-4ed9-8658-4a1c140ebcb1) UImage* ItemImage [BindWidget] => _Icon image_
 
 ![UTextBlock](https://github.com/Klian326/UnrealDocResources/assets/48155922/27f977c2-b7f1-4d01-9f53-e440e080e258) UTextBlock* ItemCount [BindWidget] => _Stack count visualization_
+
+# Functions
+
+![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBI_Widget_Grid* GetGridParent() => _Return the grid widget to which this item widget belongs._
+
+![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates GetItemSize() => _Return the (Inventory) size of this item._
+
+![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) int32 GetItemAmount() => _Get amount of items in this stack_
+
+![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBInventoryComponent* GetLinkedInventory() => _Return the associated Inventory._
+
