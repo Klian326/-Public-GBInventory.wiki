@@ -2,7 +2,7 @@ Parent: [UBlueprintFunctionLibrary](https://docs.unrealengine.com/5.1/en-US/API/
 
 ***
 
-# Functions
+# Function Library
 
 ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryPropertyMap MakeInventoryPropertyMap(const TMap<FString, FString> Properties) 
 
