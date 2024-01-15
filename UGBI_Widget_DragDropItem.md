@@ -24,4 +24,6 @@ v͟o͟i͟d͟ SetItemWidget(UGBI_Widget_Item* ItemWidget) => _Set original Item w
 
 ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) int32 GetItemAmount() => _Return the stack value of the current represented item._
 
+# Function
+
 ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates GetItemSize() => _Return the size of the represented item (in grid squares)._
