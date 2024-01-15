@@ -34,7 +34,7 @@ _Amount of items in this stack_
 
 ***
 
-![UuserWidgetIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/368d8b75-00c3-4e09-a765-cea9751ffa9b) UGBI_Widget_Grid* GridParentWidget
+![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBI_Widget_Grid* GridParentWidget
 
 _Pointer to the Grid this widget belongs to_
 
