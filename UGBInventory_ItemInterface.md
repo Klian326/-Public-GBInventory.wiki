@@ -14,7 +14,7 @@ _Return the stack amount of the Actor implementing this interface._
 
 _Set the item data for the Actor implementing this interface._
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ SetItemAmount(const int32 InAmount
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ SetItemAmount(const int32 InAmount)
 
 _Set the item stack amount for the Actor implementing this interface._
 
