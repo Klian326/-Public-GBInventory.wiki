@@ -10,7 +10,9 @@ Widget used for the drag-drop operation.
 
 _Log Debug?_
 
-![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBI_Widget_Item* WidgetPointer => _Pointer to the root widget item still in the grid inventory after the drag event_
+![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBI_Widget_Item* WidgetPointer 
+
+_Pointer to the root widget item still in the grid inventory after the drag event_
 
 ![Icon_Vector](https://github.com/Klian326/UnrealDocResources/assets/48155922/33654158-b193-46c8-bccb-c6c97b127bbc) FVector2D DragOffset
 
