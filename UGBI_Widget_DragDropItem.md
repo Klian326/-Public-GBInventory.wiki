@@ -10,7 +10,7 @@ Widget used for the drag-drop operation.
 
 _Log Debug?_
 
-![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBI_Widget_Item* WidgetPointer 
+![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) [UGBI_Widget_Item*](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_Item) WidgetPointer 
 
 _Pointer to the root widget item still in the grid inventory after the drag event_
 
@@ -32,7 +32,7 @@ _Return the associated inventory._
 
 _Set original Item widget reference (UGBI_Widget_Item)._
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBI_Widget_Item* GetItemWidget()
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) [UGBI_Widget_Item*](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_Item) GetItemWidget()
 
 _Return the original Item widget reference (UGBI_Widget_Item)._
 
