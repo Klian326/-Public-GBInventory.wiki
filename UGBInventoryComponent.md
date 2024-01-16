@@ -145,4 +145,41 @@ _Drop item(s) occupying given coordinates._
 _Reorder the inventory from large to small, prioritizing by stack amount._
 
 ***
+***
+***
 
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool InBounds(const FGBInventoryCoordinates Origin, const FGBInventoryCoordinates ObjectSize)
+
+_Return true if the item is entirely within the boundaries of this inventory. (UI)_
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Array_Int](https://github.com/Klian326/UnrealDocResources/assets/48155922/26cac3aa-897c-4525-ab07-dbf1ae0dad06) TArray<int32> IsOverlappingAnyItem(const FGBInventoryCoordinates Origin, const FGBInventoryItem InItem)
+
+_Return true if the item is overlapping with any other item. (UI)_
+
+***
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) int32 GetAvailableIndexesCountForItem(const struct FGBInventoryItem InItem)
+
+_Return the count of available indexes in the inventory, considering its size and attempting both rotations._
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Int32](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/48ccc5d3-6c60-497e-b918-bb7d90c59fcc) int32 GetFirstAvailableIndexForItem(const struct FGBInventoryItem InItem)
+
+_Return the first available index for the given item, considering its size and attempting both rotations._
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool CanAddToInventory(const struct FGBInventoryItem InItem)
+
+_Return true if the item can ever be added to the inventory, considering its size and attempting both rotations._
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool CanAddToInventoryByCoords(const FGBInventoryCoordinates Coords, const struct FGBInventoryItem InItem)
+
+_Return true if the item can be added to the inventory given the coordinates, considering its size and overlapping with other items._
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool CanAddToInventoryByIndex(const int32 Index, const struct FGBInventoryItem InItem)
+
+_Return true if the item can be added to the inventory given the index, considering its size and overlapping with other items._
+
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryOccupyingCoordinates CalculateOccupyingCoords(const FGBInventoryCoordinates Origin, const FGBInventoryCoordinates Size)
+
+_Return the list of occupying coordinates, given the origin and size of the object._
+
+***
