@@ -26,6 +26,8 @@ _The actual list of slots (runtime)_
 
 # Delegates
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/3a054111-522e-43c5-a13c-89776215ff69)
+
 ![DelegateIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/65fa1c55-284c-4fe8-b622-eb1fe1aec229) FOnInventoryChanged OnInventoryChanged
 
 _Called when the inventory changed_
