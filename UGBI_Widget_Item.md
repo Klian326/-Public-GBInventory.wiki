@@ -55,6 +55,8 @@ _Stack count visualization_
 
 # Functions
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/fa839846-d554-4ca0-9047-e34c7847e82b)
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBI_Widget_Grid* GetGridParent()
 
 _Return the grid widget to which this item widget belongs._
