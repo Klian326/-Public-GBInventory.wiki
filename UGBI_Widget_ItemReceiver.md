@@ -6,6 +6,8 @@ Base class for UI objects designed to receive items. (UGBI_Widget_Grid, UGBI_Wid
 
 ## Properties
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/f5fc066f-066a-4e3b-935f-3273c1cc4383)
+
 ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) UGBInventoryComponent* LinkedInventory
 
 _Pointer to the Inventory associated with this widget._
