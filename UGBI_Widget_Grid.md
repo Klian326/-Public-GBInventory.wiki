@@ -5,6 +5,9 @@ Parent: [UGBI_Widget_ItemReceiver](https://github.com/Klian326/-Public-GBInvento
 Widget used as inventory representation.
 
 # Properties
+
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/a7699e7e-aa12-4fd0-99c0-033c4c8437b2)
+
 ![Icon_Class](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/3e55b4b3-1df8-4ecf-b107-a11277ccd3fb) TSubclassOf<class UGBI_Widget_Item> ItemWidgetClass
 
 _Widget class to use for the visual representation of an item contained in the inventory._
