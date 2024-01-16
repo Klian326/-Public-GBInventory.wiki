@@ -19,6 +19,8 @@ _Tags required for an item to be stored in a slot or inventory._
 _Tags used to prevent items from being stored in a slot or inventory._
 
 ## Delegates
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/31e144b2-7565-4a0c-bded-2f3a924d6b21)
+
 ![DelegateIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/65fa1c55-284c-4fe8-b622-eb1fe1aec229) FOnReceiveEntry OnReceiveEntry
 
 _Called when this widget receives an item through a drag and drop event._
