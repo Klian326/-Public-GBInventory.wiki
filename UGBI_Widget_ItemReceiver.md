@@ -34,6 +34,7 @@ _Called when this widget receives but rejects an item through a drag and drop ev
 _Called when an item is removed from this slot._
 
 ## Functions
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/8f32da32-e930-49ce-9b00-793ac748de03)
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) UGBInventoryComponent* GetLinkedInventory()
 
