@@ -4,6 +4,8 @@ Parent: [UActorComponent](https://docs.unrealengine.com/5.1/en-US/API/Runtime/En
 
 # Properties
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/ccfb8ed3-7388-4980-a2eb-64f14df0dff3)
+
 ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool bDebug => _Enables Log Debug._
 
 ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool bDebugBounds=> _Log Debug for bounds?_
