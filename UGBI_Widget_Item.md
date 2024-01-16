@@ -33,6 +33,8 @@ _Pointer to the Grid this widget belongs to_
 
 # Components
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/f527bec5-1510-473d-856c-e4ed7ee61eaa)
+
 ![UBoxSize](https://github.com/Klian326/UnrealDocResources/assets/48155922/2c5f4308-de3e-40fd-8edd-2302659ce24c) USizeBox* ItemSizeBox [BindWidget]
 
 _Main component used to resize this widget and match the specified item size_
