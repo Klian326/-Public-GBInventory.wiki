@@ -6,6 +6,8 @@ Widget used for the drag-drop operation.
 
 # Properties
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/1cdd1ef3-3e6c-4ec8-aac2-52340574e500)
+
 ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool bDebug
 
 _Log Debug?_
