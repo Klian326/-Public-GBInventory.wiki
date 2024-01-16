@@ -56,40 +56,93 @@ _Called when any item slot has changed_
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryData GetInventory()
 
+_Return the inventory parameter, including updated slots._
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool GetInventorySlot(const FName SlotName, FGBInventorySlot& SlotOut)
+
+_Return true if it founds the specified slot, and its value as reference._
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates GetInventorySize()
 
+_Return the current inventory size._
+
+***
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryEntry GetEntryFromCoordinates(const FGBInventoryCoordinates Coordinates)
+
+_Return the entry occupying the secified coordinates._
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryEntry GetEntryFromIndex(const int32 Index)
 
+_Return the entry occupying the specified index._
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventorySlotList GetInventorySlots()
 
+_Return all the inventory slots._
+
+***
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool SetInventory(const FGBInventoryData NewInventory)
 
+_Set the current inventory (Overrides)._
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ SetInventorySize(const FGBInventoryCoordinates Size)
+
+_Set the current inventory size._
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ SetInventorySlotItem(const FName SlotName, const FGBInventoryItem InItem, const EGBI_SlotReplacementMethod ShouldDrop = EGBI_SlotReplacementMethod::Inventory)
 
+_Set the value of the specified slot._
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ SetInventorySlots(const TArray<FGBInventoryStoredSlot> NewSlots, const EGBI_SlotReplacementMethod ShouldDrop)
+
+_Set all the inventory slots._
+
+***
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateStoredInventorySlots()
 
+_Force an update of the stored slots in this inventory (used for saving/switching actor)._
+
+***
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ TryAddToInventory(UGBInventoryItemObject* Object, const int32 Amount = 1)
+
+_Try to add the item into the inventory (Using a live UGBInventoryItemObject class)._
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ TryAddToInventory_Struct(struct FGBInventoryItem StructObject, const int32 Amount = 1)
 
+_Try to add the item into the inventory (specified as Structure)._
+
+***
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ RemoveFromInventory(const FGBInventoryItem Item, const int32 Amount)
+
+_Remove item(s) from inventory._
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ RemoveFromInventoryByIndex(const int32 Index, const int32 Amount = -1)
 
+_Remove item(s) occupying given index._
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ RemoveFromInventoryByCoordinates(const FGBInventoryCoordinates InCoords, const int32 Amount = -1)
+
+_Remove item(s) occupying given coordinates._
+
+***
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ DropFromInventoryByIndex(const int32 Index)
 
+_Drop item(s) occupying given index._
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ DropFromInventoryByCoordinates(const FGBInventoryCoordinates InCoords)
 
+_Drop item(s) occupying given coordinates._
+
+***
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ ReorderInventory()
+
+_Reorder the inventory from large to small, prioritizing by stack amount._
+
+***
 
