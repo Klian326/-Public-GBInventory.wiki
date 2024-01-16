@@ -3,11 +3,6 @@ BGInventory is a very accessible and fast Grid-Based inventory system for Unreal
 
 ## Features:
 * **GBInventoryComponent** : is the main Actor component used to assign an inventory to any actor.
-* **UGBI_Widget_Grid** : is a widget class to automatically generate the grid associated to any UGBI_Widget_Grid.
-* **UGBI_Widget_Item** : is a widget class to visually represent any item on the UI.
-* **UGBI_Widget_DragDropItem** : used in association with **UGBI_Widget_Item** to perform drag and drop operations.
-* **UGBI_Widget_Drop** : is a widget class to drop any item when a **UGBI_Widget_DragDropItem** is dropped on it.
-* **UGBI_Widget_Slot** : used for single item slots. Useful for things like the equipment menu or the action bar.
 * **Struct Serialization** : the plugin includes a way to serialize any item or inventory as FString thanks to the use of Json scripts.
 * **Multiplayer Support** : completely replicated for both **Dedicated Server** and **Listen Server** replication modes.
 * **Inventory Multiaccess** : multiple players can interact with the same inventory at the same time.
@@ -20,6 +15,13 @@ BGInventory is a very accessible and fast Grid-Based inventory system for Unreal
 * **Save/Load friendly** : it's very simple to Save and Load your inventories thanks to the Json serialization.
 * **Equipment Example** : simple blueprint example of a working Equipment UI, using **UGBI_Widget_Slot**.
 * **Debug Logging** : you can enable debug logging to see what's going on in your classes while testing.
+
+### Widgets
+* **UGBI_Widget_Grid** : is a widget class to automatically generate the grid associated to any UGBI_Widget_Grid.
+* **UGBI_Widget_Item** : is a widget class to visually represent any item on the UI.
+* **UGBI_Widget_DragDropItem** : used in association with **UGBI_Widget_Item** to perform drag and drop operations.
+* **UGBI_Widget_Drop** : is a widget class to drop any item when a **UGBI_Widget_DragDropItem** is dropped on it.
+* **UGBI_Widget_Slot** : used for single item slots. Useful for things like the equipment menu or the action bar.
 
 # Example DefaultGameplayTags.ini tags
 
