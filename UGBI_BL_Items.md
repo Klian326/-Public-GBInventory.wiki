@@ -2,6 +2,8 @@ Parent: [UBlueprintFunctionLibrary](https://docs.unrealengine.com/5.1/en-US/API/
 
 ***
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/1b4f1609-6375-4863-b039-3cf0906a6269)
+
 # Function Library
 
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryItem CreateInventoryItemFromActor(UObject* WorldContextObject, AActor* InActor, const FGBInventoryPropertyMap InInventoriesPropertyMap)
