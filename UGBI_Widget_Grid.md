@@ -44,6 +44,9 @@ _Canvas containing item widgets._
 ***
 
 # Functions
+
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/085d390a-c18b-4fd0-b6c4-5037de1f5589)
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates GetDragAndDropMouseCoordinates(const FGeometry& InGeometry, const FPointerEvent& InDragDropEvent, UDragDropOperation* InOperation)
 
 _Return the equivalent coordinates of the current cursor location when performing a drag and drop operation on this widget._
