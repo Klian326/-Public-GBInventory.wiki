@@ -57,3 +57,16 @@ _Link this widget to a specific inventory component, acting as a visual represen
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ RemoveUpdateByInventoryComponent()
 
 _Remove the link between this widget and the currently assigned inventory._
+
+***
+
+`C++ Implemantations
+	*******************
+	virtual void GetItemData_Implementation(FGBInventoryItem& InItem) const override;
+	virtual void GetItemAmount_Implementation(int32& OutAmount) const override;
+	virtual void SetItemData_Implementation(const FGBInventoryItem InItem, const int32 InAmount) override;
+	virtual void SetItemAmount_Implementation(int32 InAmount) override;
+
+	virtual void ItemDropped_Implementation(class UGBInventoryComponent* OldInventory);
+	virtual void ItemAssignedToSlot_Implementation(const FName SlotName, class UGBInventoryComponent* OldInventory);
+	virtual void ItemInteraction_Implementation(FGameplayTagContainer& InteractionTags);`
