@@ -50,46 +50,46 @@ _Canvas containing item widgets._
 
 ![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/085d390a-c18b-4fd0-b6c4-5037de1f5589)
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) FGBInventoryCoordinates GetDragAndDropMouseCoordinates(const FGeometry& InGeometry, const FPointerEvent& InDragDropEvent, UDragDropOperation* InOperation)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) `FGBInventoryCoordinates GetDragAndDropMouseCoordinates(const FGeometry& InGeometry, const FPointerEvent& InDragDropEvent, UDragDropOperation* InOperation)`
 
 _Return the equivalent coordinates of the current cursor location when performing a drag and drop operation on this widget._
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ AddItem(const FGBInventoryItem Item, const FGBInventoryCoordinates Origin, const int32 Amount = 1)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) `v͟o͟i͟d͟ AddItem(const FGBInventoryItem Item, const FGBInventoryCoordinates Origin, const int32 Amount = 1)`
 
 _Add a visual representation of an item to the grid. (UI)_
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ RemoveItem(const FGBInventoryCoordinates Origin)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) `v͟o͟i͟d͟ RemoveItem(const FGBInventoryCoordinates Origin)`
 
 _Remove the visual representation of an item from the grid. (UI)_
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ AddItemByEntry(const int32 InventoryIndex, const FGBInventoryEntry Entry)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) `v͟o͟i͟d͟ AddItemByEntry(const int32 InventoryIndex, const FGBInventoryEntry Entry)`
 
 _Add a visual representation of an entry to the grid. (UI)_
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ AddToInventory(const FGBInventoryItem Item, const FGBInventoryCoordinates Origin, class UGBInventoryComponent* OldInventory, const FGBInventoryCoordinates OldCoords)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) `v͟o͟i͟d͟ AddToInventory(const FGBInventoryItem Item, const FGBInventoryCoordinates Origin, class UGBInventoryComponent* OldInventory, const FGBInventoryCoordinates OldCoords)`
 
 _Add an item to the associated inventory. (Component)_
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ virtual void RemoveFromInventory(const FGBInventoryCoordinates Origin, const int32 Amount = 1) 
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) `v͟o͟i͟d͟ virtual void RemoveFromInventory(const FGBInventoryCoordinates Origin, const int32 Amount = 1)` 
 
 _Remove an item from the associated inventory. (Component)_
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ DropFromInventory(const FGBInventoryCoordinates Origin)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) `v͟o͟i͟d͟ DropFromInventory(const FGBInventoryCoordinates Origin)`
 
 _Drop an item from the associated inventory. (Component)_
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ SetGrid(const FGBInventoryCoordinates& InGridSize, const float& InSquareSize)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) `v͟o͟i͟d͟ SetGrid(const FGBInventoryCoordinates& InGridSize, const float& InSquareSize)`
 
 _Set the grid visual representation. (Size, colors, brush etc...)_
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateItems()
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) `v͟o͟i͟d͟ UpdateItems()`
 
 _Set the grid visual representation. (Size, colors, brush etc...)._
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateItems()
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) `v͟o͟i͟d͟ UpdateItems()`
 
 _Update the visual representation to match the current state of the inventory._
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) ItemEntriesAreDifferent(const FGBInventoryEntry Entry1, UGBI_Widget_Item* WidgetEntry)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) `ItemEntriesAreDifferent(const FGBInventoryEntry Entry1, UGBI_Widget_Item* WidgetEntry)`
 
 _Return true if the values associated with a widget item are different from those specified._
