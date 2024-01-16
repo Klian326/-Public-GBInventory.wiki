@@ -26,6 +26,8 @@ _Used to signal if the DragDrop Widget is over a valid receiver [UGBI_Widget_Ite
 
 # Functions
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/f1872fc0-5486-4540-b020-639a7929faf1)
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UGBInventoryComponent* GetLinkedInventory()
 
 _Return the associated inventory._
