@@ -60,14 +60,18 @@ _Remove the link between this widget and the currently assigned inventory._
 
 ***
 
-`//C++ Implemantations`
-
-`//*******************`
+## C++ Implemantations
 
 `virtual void GetItemData_Implementation(FGBInventoryItem& InItem) const override;`
+
 `virtual void GetItemAmount_Implementation(int32& OutAmount) const override;`
+
 `virtual void SetItemData_Implementation(const FGBInventoryItem InItem, const int32 InAmount) override;`
+
 `virtual void SetItemAmount_Implementation(int32 InAmount) override;`
+
 `virtual void ItemDropped_Implementation(class UGBInventoryComponent* OldInventory);`
+
 `virtual void ItemAssignedToSlot_Implementation(const FName SlotName, class UGBInventoryComponent* OldInventory);`
-`virtual void ItemInteraction_Implementation(FGameplayTagContainer& InteractionTags);`
+
+`virtual void ItemInteraction_Implementation(FGameplayTagContainer& InteractionTags); `
