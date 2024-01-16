@@ -5,6 +5,8 @@ Base class for UI objects designed to receive items. ([UGBI_Widget_Grid](https:/
 
 # Properties
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/64f53688-b20b-4f6d-a451-4084524fc8f6)
+
 ![Icon_Bool](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/e01833b4-e61e-46cc-925f-050b7dc798e7) bool bDebug
 
 _Enables Log Debug._
