@@ -2,6 +2,8 @@ Parent: [UInterface](https://docs.unrealengine.com/5.1/en-US/API/Runtime/CoreUOb
 
 ***
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/7461dd0d-25f4-409b-bd4b-9ae07b883b90)
+
 ![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ GetItemData(struct FGBInventoryItem& InItem)
 
 _Return the Item Data of the implementing Actor_
