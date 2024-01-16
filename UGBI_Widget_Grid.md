@@ -29,6 +29,9 @@ _List of widget contained in this grid widget (runtime)._
 ***
 
 # Components
+
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/e2edf876-2403-4c67-9a54-97b2f5248886)
+
 ![UuserWidgetIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/368d8b75-00c3-4e09-a765-cea9751ffa9b) [UGBI_Widget_GridDrawer*](https://github.com/Klian326/-Public-GBInventory/wiki/UGBI_Widget_GridDrawer) GridDrawer [BindWidget]
 
 _Custom widget which will draw the lines for the inventory grid._
