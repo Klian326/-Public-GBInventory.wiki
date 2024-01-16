@@ -8,7 +8,7 @@ Base class for UI objects designed to receive items. (UGBI_Widget_Grid, UGBI_Wid
 
 ![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/f5fc066f-066a-4e3b-935f-3273c1cc4383)
 
-![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) UGBInventoryComponent* LinkedInventory
+![Icon_Struct](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/bad91a16-e7ba-48ba-a37d-26df9e7cb173) [UGBInventoryComponent*](https://github.com/Klian326/-Public-GBInventory/wiki/UGBInventoryComponent) LinkedInventory
 
 _Pointer to the Inventory associated with this widget._
 
@@ -38,7 +38,7 @@ _Called when an item is removed from this slot._
 ## Functions
 ![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/8f32da32-e930-49ce-9b00-793ac748de03)
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) UGBInventoryComponent* GetLinkedInventory()
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) [UGBInventoryComponent*](https://github.com/Klian326/-Public-GBInventory/wiki/UGBInventoryComponent) GetLinkedInventory()
 
 _Return the inventory associated with this widget._
 
@@ -50,7 +50,7 @@ _Return the required tags for accepting an item._
 
 _Return the disallowed tags preventing the acceptance of an item._
 
-![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateByInventoryComponent(class UGBInventoryComponent* InInventory)
+![FuncIcon](https://github.com/Klian326/UnrealDocResources/assets/48155922/db1b92e9-3489-40a6-8ce0-103271994e50) v͟o͟i͟d͟ UpdateByInventoryComponent(class [UGBInventoryComponent*](https://github.com/Klian326/-Public-GBInventory/wiki/UGBInventoryComponent) InInventory)
 
 _Link this widget to a specific inventory component, acting as a visual representation of it._
 
