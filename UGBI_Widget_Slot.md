@@ -4,6 +4,8 @@ Parent: [UGBI_Widget_ItemReceiver](https://github.com/Klian326/-Public-GBInvento
 
 # Properties
 
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/bbcd0068-2c06-47f5-b168-20d0ce9fb4b1)
+
 ![Icon_Pointer](https://github.com/Klian326/-Public-VRPhysicsBrawl/assets/48155922/b0fe1b1f-058f-4395-8100-18552b44ba64) UTexture2D* DefaultIcon
 
 _Default icon when this slot is empty._
@@ -21,6 +23,8 @@ _Should remove the item from the inventory when occupied? Default is true._
 _Enables Log Debug._
 
 # Components
+
+![image](https://github.com/Klian326/-Public-GBInventory/assets/48155922/27b5ca8b-d12a-43a4-8d36-95344f92b123)
 
 ![UImage](https://github.com/Klian326/UnrealDocResources/assets/48155922/4c3e89f4-2e69-4ed9-8658-4a1c140ebcb1) UImage* ItemImage [BindWidget]
 
